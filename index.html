@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Noor: Quran &amp; Dhikr</title>
+  <meta name="description" content="Privacy Policy for Noor: Quran &amp; Dhikr (Android application package com.noorapp.android)." />
+  <meta name="referrer" content="no-referrer" />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8f6f0;
+      --surface: #ffffff;
+      --ink: #162422;
+      --muted: #4c5f5c;
+      --line: #d9e0dc;
+      --accent: #0b3d38;
+      --accent-soft: #e6f0ed;
+      --gold: #9a7a34;
+      --warn-bg: #fff8e6;
+      --warn-border: #d9b55c;
+      --warn-ink: #5c4308;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c1716;
+        --surface: #122321;
+        --ink: #edf3f1;
+        --muted: #b0c2be;
+        --line: #233b37;
+        --accent: #7cc9bd;
+        --accent-soft: #17302c;
+        --gold: #dfc27c;
+        --warn-bg: #2a2311;
+        --warn-border: #9a7a34;
+        --warn-ink: #f5dfab;
+      }
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--accent);
+      color: #ffffff;
+      padding: 0.75rem 1rem;
+      z-index: 100;
+    }
+
+    .skip-link:focus {
+      left: 1rem;
+      top: 1rem;
+    }
+
+    header {
+      background: #0b3d38;
+      color: #f8f6f0;
+      padding: 2.5rem 1.25rem 2rem;
+      border-bottom: 3px solid #c9a961;
+    }
+
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .brand {
+      display: inline-block;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #e4c986;
+      margin-bottom: 0.5rem;
+    }
+
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: clamp(1.75rem, 4vw, 2.3rem);
+      line-height: 1.2;
+      font-weight: 700;
+    }
+
+    .meta {
+      margin: 0;
+      font-size: 0.95rem;
+      color: #d5e3df;
+    }
+
+    main {
+      padding: 1.75rem 1.25rem 3rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 1.35rem 1.4rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .placeholder {
+      background: var(--warn-bg);
+      border: 1px dashed var(--warn-border);
+      color: var(--warn-ink);
+      border-radius: 8px;
+      padding: 0.1rem 0.45rem;
+      font-weight: 600;
+    }
+
+    nav.toc h2 {
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin: 0 0 0.75rem;
+    }
+
+    nav.toc ol {
+      margin: 0;
+      padding-left: 1.25rem;
+      columns: 1;
+    }
+
+    @media (min-width: 620px) {
+      nav.toc ol {
+        columns: 2;
+        column-gap: 2rem;
+      }
+    }
+
+    nav.toc li {
+      margin-bottom: 0.25rem;
+      font-size: 0.95rem;
+    }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 1.35rem 1.4rem;
+      margin-bottom: 1.25rem;
+    }
+
+    h2 {
+      margin: 0 0 0.75rem;
+      font-size: 1.25rem;
+      line-height: 1.3;
+      color: var(--accent);
+    }
+
+    h3 {
+      margin: 1.1rem 0 0.4rem;
+      font-size: 1.02rem;
+      color: var(--ink);
+    }
+
+    p {
+      margin: 0 0 0.85rem;
+    }
+
+    p:last-child, ul:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 0 0 0.85rem;
+      padding-left: 1.25rem;
+    }
+
+    li {
+      margin-bottom: 0.35rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    a:hover, a:focus {
+      color: var(--gold);
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin: 0.75rem 0 0.25rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      min-width: 520px;
+    }
+
+    th, td {
+      text-align: left;
+      vertical-align: top;
+      padding: 0.65rem 0.7rem;
+      border-bottom: 1px solid var(--line);
+    }
+
+    th {
+      background: var(--accent-soft);
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.75rem;
+      margin-top: 0.5rem;
+    }
+
+    @media (min-width: 600px) {
+      .summary-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .summary-item {
+      background: var(--accent-soft);
+      border-radius: 10px;
+      padding: 0.8rem 0.95rem;
+      font-size: 0.94rem;
+    }
+
+    .summary-item strong {
+      display: block;
+      margin-bottom: 0.15rem;
+      color: var(--accent);
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 1.5rem 1.25rem 2.5rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--accent-soft);
+      padding: 0.1rem 0.35rem;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header>
+    <div class="wrap">
+      <span class="brand">Noor · Quran &amp; Dhikr</span>
+      <h1>Privacy Policy</h1>
+      <p class="meta">
+        Effective date: <strong>31 December 2026</strong> &middot;
+        Android package: <code>com.noorapp.android</code> &middot;
+        Contact: <a href="mailto:noorqurandhikr@gmail.com" style="color:#f4dfab;">noorqurandhikr@gmail.com</a>
+      </p>
+    </div>
+  </header>
+
+  <main id="main-content" class="wrap">
+    <div class="card" aria-label="Privacy highlights">
+      <p>
+        <strong>Noor</strong> (<em>Noor: Quran &amp; Dhikr</em>) is a general-audience Islamic companion app for reading and listening to the Quran, browsing Hadith, tracking Dhikr, checking prayer times, and finding the Qibla direction. This Privacy Policy explains what information Noor handles, what stays on your device, and which third-party services are contacted when you use the app.
+      </p>
+      <div class="summary-grid">
+        <div class="summary-item">
+          <strong>No accounts or profiles</strong>
+          You do not register, sign in, or create an account to use Noor.
+        </div>
+        <div class="summary-item">
+          <strong>No ads, analytics, or tracking</strong>
+          Noor does not include advertising, analytics, crash-reporting, or tracking SDKs.
+        </div>
+        <div class="summary-item">
+          <strong>Local-first personal state</strong>
+          Bookmarks, Dhikr counts, prayer settings, and preferences are stored on your device (see Sections 4 and 5 for optional location processing and Android backup/transfer).
+        </div>
+        <div class="summary-item">
+          <strong>This webpage uses no cookies</strong>
+          This Privacy Policy page uses no JavaScript, cookies, analytics, or third-party trackers.
+        </div>
+      </div>
+    </div>
+
+    <nav class="card toc" aria-label="Table of contents">
+      <h2>Contents</h2>
+      <ol>
+        <li><a href="#who-we-are">Who We Are (Data Controller)</a></li>
+        <li><a href="#no-accounts-tracking">No Accounts, Analytics, or Advertising</a></li>
+        <li><a href="#local-storage">Information Stored Locally on Your Device</a></li>
+        <li><a href="#location">Location Permission, GPS &amp; Reverse Geocoding</a></li>
+        <li><a href="#auto-backup">Android Auto Backup</a></li>
+        <li><a href="#permissions">App Permissions</a></li>
+        <li><a href="#third-party-services">Backend Hosting &amp; Third-Party Services</a></li>
+        <li><a href="#support-email">Support Emails</a></li>
+        <li><a href="#legal-bases">Legal Bases (UK GDPR)</a></li>
+        <li><a href="#international-transfers">International Data Transfers</a></li>
+        <li><a href="#retention-security-deletion">Retention, Security &amp; Deletion</a></li>
+        <li><a href="#children">Children's Privacy</a></li>
+        <li><a href="#your-rights">Your Privacy Rights</a></li>
+        <li><a href="#changes-contact">Policy Changes &amp; Contact</a></li>
+      </ol>
+    </nav>
+
+    <section id="who-we-are">
+      <h2>1. Who We Are (Data Controller)</h2>
+      <p>
+        For the purposes of the UK General Data Protection Regulation (<strong>UK GDPR</strong>) and the <strong>Data Protection Act 2018</strong>, the data controller responsible for Noor is:
+      </p>
+      <ul>
+        <li><strong>Data Controller:</strong> Ervis Gjediku</li>
+        <li><strong>App / Brand:</strong> Noor (<em>Noor: Quran &amp; Dhikr</em>, Android package <code>com.noorapp.android</code>)</li>
+        <li><strong>Contact email:</strong> <a href="mailto:noorqurandhikr@gmail.com">noorqurandhikr@gmail.com</a></li>
+        <li><strong>Policy URL:</strong> <a href="https://ervis29.github.io/noor-privacy/">https://ervis29.github.io/noor-privacy/</a></li>
+      </ul>
+    </section>
+
+    <section id="no-accounts-tracking">
+      <h2>2. No Accounts, Analytics, or Advertising</h2>
+      <ul>
+        <li>Noor does <strong>not</strong> offer user registration, login, user profiles, subscriptions, in-app purchases, or cloud-synced personal accounts.</li>
+        <li>Noor does <strong>not</strong> integrate advertising networks, analytics tools, crash-reporting SDKs, or cross-app tracking technologies.</li>
+        <li>Noor does <strong>not</strong> sell, rent, or trade personal information.</li>
+        <li><strong>Ordinary connection metadata:</strong> Even though Noor does not include analytics, advertising, or tracking SDKs, connecting over the internet to load Quran content, audio, Hadith, or the live stream necessarily sends ordinary <em>request metadata</em> from your device (such as your IP address, requested URL/path, and default user-agent string) to our hosting provider (Railway) and the relevant third-party content or streaming providers. Those providers may also generate and process <em>response and server metadata</em> (such as request timestamps and HTTP status codes) to operate and secure their services.</li>
+        <li>If you enable Android's own system-level usage and diagnostics settings, Google or your device manufacturer may collect diagnostic data separately under their own privacy policies.</li>
+      </ul>
+    </section>
+
+    <section id="local-storage">
+      <h2>3. Information Stored Locally on Your Device</h2>
+      <p>
+        The information you create while using Noor is stored inside the app's private storage on your device (<code>AsyncStorage</code> and, on Android, private <code>SharedPreferences</code> used by Noor's home-screen widgets and media controls). Noor does <strong>not</strong> upload this data to its servers — though see Sections 4 and 5 for optional Prayer Times reverse geocoding and Android backup or transfer mechanisms, which involve processing outside local app storage.
+      </p>
+      <p>Locally stored items include:</p>
+      <ul>
+        <li><strong>Quran reading state:</strong> Saved Quran verse bookmarks, last-read Surah/verse position, and daily reading progress counter.</li>
+        <li><strong>Hadith bookmarks:</strong> Hadith entries you choose to save.</li>
+        <li><strong>Dhikr data:</strong> Dhikr counters, continuous counter value, and local reminder schedules.</li>
+        <li><strong>Prayer &amp; location preferences:</strong> Your chosen location (coordinates, city label, and whether it was selected manually or detected via GPS), calculation method, Asr madhab, cached prayer times, notification preferences, and individual prayer alert sound selections.</li>
+        <li><strong>App &amp; media preferences:</strong> Selected interface language, appearance mode (light/dark/system), Noor theme, widget theme, Qibla theme, Arabic script, translation preference, and Quran audio repeat/shuffle preferences.</li>
+        <li><strong>Widget &amp; playback state (Android):</strong> Current Surah title, reciter name/artwork identifier, playback state, prayer schedule summary, Dhikr count/label, and a local read-only media-session diagnostic log viewable inside Settings.</li>
+      </ul>
+      <p>
+        Compass and magnetometer sensor readings used by the Qibla screen are processed temporarily in device memory and are not stored or transmitted.
+      </p>
+    </section>
+
+    <section id="location">
+      <h2>4. Location Permission, GPS &amp; Reverse Geocoding</h2>
+      <p>
+        Location access is <strong>optional</strong> and used strictly in the <strong>foreground</strong> (Noor never requests background location). Qibla and Prayer Times handle location separately:
+      </p>
+      <ul>
+        <li><strong>Manual city selection (no GPS required):</strong> You can select a city manually inside Prayer Times without granting location permission.</li>
+        <li><strong>Qibla (in-memory only):</strong> When you open and use the Qibla feature, Noor accesses your device's foreground location to calculate the bearing to the Kaaba (including magnetic declination adjustment) on your device. Those coordinates remain in memory only while you use Qibla and are not saved by Qibla.</li>
+        <li><strong>Prayer Times (explicit tap only):</strong> Prayer Times does <strong>not</strong> automatically check or retrieve your location when the screen loads — even if you previously granted location permission for Qibla. Prayer Times accesses GPS only after you explicitly tap <strong>"Use my location"</strong>. (If permission is already granted, Android will not prompt you again, but your tap is still required.)</li>
+        <li><strong>Reverse geocoding &amp; local storage in Prayer Times:</strong> After you tap "Use my location", Prayer Times calculates prayer times on your device, may use the device's available reverse-geocoding service to turn those coordinates into a readable city or location label, and saves the selected GPS location (coordinates and label) in Noor's local app settings on your device so your schedule remains available. Coordinates may be sent to the provider operating that service, under its own privacy terms.</li>
+        <li><strong>No location sent to Noor's server:</strong> Noor does <strong>not</strong> transmit your GPS coordinates to Noor's backend server or to any advertising or analytics service.</li>
+      </ul>
+    </section>
+
+    <section id="auto-backup">
+      <h2>5. Android Auto Backup</h2>
+      <p>
+        Noor currently leaves Android Auto Backup enabled (<code>android:allowBackup="true"</code>). When supported and enabled on your device, Android may back up eligible private app data — including bookmarks, Dhikr counts, app preferences, cached prayer times, saved prayer-location coordinates, and eligible widget preferences and settings (such as local playback and diagnostic state) — and restore it if you reinstall Noor or move to another Android device.
+      </p>
+      <p>
+        Depending on your device and how it is configured, backups or transfers may be handled by Google's backup service or another device- or manufacturer-supported backup or transfer mechanism, under that provider's own privacy, security, and retention policies. Whether backup and restoration occur depends on your device settings, Android version, supported backup services, and applicable system limits. Noor's developer cannot access or delete backups once they are stored by the external backup provider.
+      </p>
+      <p>
+        <strong>Uninstalling vs. existing backups:</strong> Uninstalling Noor removes the app's local data from your device, <strong>but</strong> an existing backup created before uninstall may remain stored externally with your backup provider subject to its policies and settings. Depending on your Android device and backup provider, turning off backup or deleting an existing backup may affect your whole device backup or other apps rather than Noor alone.
+      </p>
+    </section>
+
+    <section id="permissions">
+      <h2>6. App Permissions</h2>
+      <p>
+        Android groups app permissions into different categories: <strong>runtime permissions</strong> (which ask for your approval while using the app), <strong>special app access</strong> (optional settings managed outside standard permission popups), and <strong>normal / install-time permissions</strong> (granted automatically by Android without a prompt). The table below summarizes the main permissions declared for Noor's features — it is not guaranteed to be the final exhaustive list until the merged release manifest (<code>AndroidManifest.xml</code>) of the production build is inspected, as underlying Android libraries may add supporting permissions.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Permission</th>
+              <th>Type</th>
+              <th>Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>ACCESS_COARSE_LOCATION</code>, <code>ACCESS_FINE_LOCATION</code></td>
+              <td>Runtime permission (optional)</td>
+              <td>Foreground-only location for Prayer Times (only when you tap &ldquo;Use my location&rdquo;) and Qibla direction. Noor does not request background location (<code>ACCESS_BACKGROUND_LOCATION</code>).</td>
+            </tr>
+            <tr>
+              <td><code>POST_NOTIFICATIONS</code></td>
+              <td>Runtime permission on Android 13+ (optional)</td>
+              <td>Show local prayer alerts, Dhikr reminders, and media playback notifications.</td>
+            </tr>
+            <tr>
+              <td><code>SCHEDULE_EXACT_ALARM</code></td>
+              <td>Special app access on Android 12+ (optional)</td>
+              <td>Optional user-enabled exact alarm scheduling for timely prayer alerts, managed through Android's Alarms &amp; reminders setting rather than a standard permission popup. When exact-alarm access is unavailable, prayer alerts may be less precise or may not be scheduled as intended, depending on Android restrictions and device behaviour.</td>
+            </tr>
+            <tr>
+              <td><code>INTERNET</code></td>
+              <td>Normal / install-time</td>
+              <td>Connect over HTTPS to load Quran text, translations, reciter lists, Quran audio streams, Hadith collections, external artwork/images, and the Makkah Live stream.</td>
+            </tr>
+            <tr>
+              <td><code>ACCESS_NETWORK_STATE</code></td>
+              <td>Normal / install-time</td>
+              <td>Included by the image-loading library to detect network connectivity changes and retry failed image requests when a connection returns.</td>
+            </tr>
+            <tr>
+              <td><code>RECEIVE_BOOT_COMPLETED</code></td>
+              <td>Normal / install-time</td>
+              <td>Included by the notifications library so scheduled local notifications (such as prayer alerts and Dhikr reminders) can be restored after your device restarts.</td>
+            </tr>
+            <tr>
+              <td><code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code></td>
+              <td>Normal / install-time</td>
+              <td>Support background media playback and lock-screen/notification media controls for Quran audio recitation and, where supported by the feature and Android/device behaviour, Makkah Live playback.</td>
+            </tr>
+            <tr>
+              <td><code>MODIFY_AUDIO_SETTINGS</code></td>
+              <td>Normal / install-time</td>
+              <td>Standard audio playback and routing control.</td>
+            </tr>
+            <tr>
+              <td><code>VIBRATE</code></td>
+              <td>Normal / install-time</td>
+              <td>Allow haptic feedback and notification vibration (no permission prompt is shown; vibration behaviour remains controlled by app and device settings).</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        <strong>Permissions excluded from production builds (subject to final merged-manifest verification):</strong> Noor does not use microphone recording, external storage access, activity/step tracking, screen overlays, or background location. Accordingly, <code>RECORD_AUDIO</code>, <code>READ_EXTERNAL_STORAGE</code>, <code>WRITE_EXTERNAL_STORAGE</code>, <code>ACTIVITY_RECOGNITION</code>, and (in production builds) <code>SYSTEM_ALERT_WINDOW</code> are configured to be blocked/excluded from the Android manifest, and <code>ACCESS_BACKGROUND_LOCATION</code> is not requested. Final confirmation of all declared and excluded permissions depends on inspecting the merged release <code>AndroidManifest.xml</code> before publication.
+      </p>
+    </section>
+
+    <section id="third-party-services">
+      <h2>7. Backend Hosting &amp; Third-Party Services</h2>
+      <p>
+        Noor's configured API and content endpoints use <strong>HTTPS</strong>. However, for dynamically returned Quran audio URLs supplied by Quran Foundation, Noor currently accepts URLs using either <code>http://</code> or <code>https://</code>, so all audio connections cannot be guaranteed to be encrypted unless enforced in a future update. When your device connects to a remote server or content delivery network (CDN), ordinary <em>request metadata</em> (such as your IP address, requested URL/path, and default user-agent string) is sent to that server so it can return the requested content, and the server may also process <em>response and server metadata</em> (such as timestamps and HTTP status codes).
+      </p>
+      <p>
+        Railway acts as Noor's hosting processor under an executed Data Processing Addendum. The other listed services are third-party providers that may receive information directly from your device or through Noor's backend, depending on the feature being used. Their respective privacy terms explain how they handle information they receive.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Service / Provider</th>
+              <th>Role in Noor</th>
+              <th>What Is Transmitted &amp; Privacy Info</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Noor Backend Proxy (Railway)</strong><br /><em>Hosting processor (executed DPA)</em><br /><code>divine-acceptance-production.up.railway.app</code></td>
+              <td>Relays Quran chapters, verses, translations, reciter lists, and audio URLs between Noor and Quran Foundation.</td>
+              <td>Noor sends only requested Quran content parameters (such as Surah, page, script, translation, language, and reciter) and adds no user ID, account information, cookies, or GPS location. Ordinary HTTPS networking still exposes your device's IP address and default user-agent string to Railway. Noor's application logs record only startup/failure and operational rate-limit events — not client IP addresses, cookies, user-agent strings, or request paths — and Noor's proxy does not forward your client IP address or device user-agent to Quran Foundation. Separately, Railway's platform observability automatically collects application logs, build logs, metrics, HTTP requests, DNS, and network flows (Tracing is Off, and no separate logging service or external log-forwarding integration was identified in our 31 December 2026 dashboard checks; no claim is made beyond what those checks establish). Railway processes and retains platform metadata under its <a href="https://railway.com/legal/privacy" rel="noopener noreferrer">Privacy Policy</a> and <a href="https://railway.com/legal/dpa" rel="noopener noreferrer">Data Processing Addendum</a>.</td>
+            </tr>
+            <tr>
+              <td><strong>Quran Foundation API &amp; Audio CDN</strong><br /><em>Third-party provider</em><br /><code>apis.quran.foundation</code> / CDN hostnames selected by Quran Foundation (e.g., <code>verses.quran.foundation</code>)</td>
+              <td>Provides Quran text, translations, metadata, and recitation audio streams.</td>
+              <td>Text and metadata requests are sent server-to-server through Railway (Noor's proxy uses its own service user-agent and does not forward your IP address or device user-agent). When you play Quran audio, your device connects directly to CDN hostnames selected by Quran Foundation (such as <code>download.quranicaudio.com</code>, <code>verses.quran.foundation</code>, <code>mirrors.quranicaudio.com</code>, and <code>audio.qurancdn.com</code>), exposing your IP address, requested audio path, and standard HTTP metadata. During our 31 December 2026 check, those hostnames were served by <strong>BunnyCDN</strong> (operated by <strong>BunnyWay d.o.o.</strong>, Slovenia; <a href="https://bunny.net/privacy/" rel="noopener noreferrer">Bunny.net Privacy Policy</a>). Bunny.net documents default IP anonymisation in raw request logs unless a customer disables it; however, Noor cannot verify Quran Foundation's actual logging configuration, whether anonymisation remains enabled, or whether permanent log storage is enabled, and future audio URLs may use other hosts. Official provider website: <a href="https://quran.foundation/" rel="noopener noreferrer">quran.foundation</a> (published provider contact: <a href="mailto:info@quran.foundation">info@quran.foundation</a>). Noor could not verify a canonical public privacy-policy URL on <code>quran.foundation</code>.</td>
+            </tr>
+            <tr>
+              <td><strong>HadeethEnc</strong><br /><em>Third-party provider</em><br /><code>hadeethenc.com</code></td>
+              <td>Provides multilingual Hadith content.</td>
+              <td>Your device requests Hadith JSON directly over HTTPS (exposing standard HTTP request metadata and selected language/category/entry IDs). Provider website: <a href="https://hadeethenc.com/" rel="noopener noreferrer">hadeethenc.com</a> (published contact email: <a href="mailto:info@hadeethenc.com">info@hadeethenc.com</a>). No official public privacy policy or API data-protection notice could be identified after reviewing its official website and API documentation; its published API terms concern content usage, not personal-data processing.</td>
+            </tr>
+            <tr>
+              <td><strong>jsDelivr CDN</strong><br /><em>Third-party provider</em><br /><code>cdn.jsdelivr.net</code></td>
+              <td>Serves static Hadith JSON files from <code>https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions</code> (collection indexes, Arabic text, and translations — no JavaScript, CSS, fonts, or images are loaded from this endpoint).</td>
+              <td>Requests are made directly from your device over HTTPS. Noor's application code sends only the <code>Accept: application/json</code> header and adds no user ID, authentication token, cookie, or location. The CDN provider can receive your IP address, the requested resource path (including collection, section, and language), and standard HTTP request metadata. jsDelivr is operated by <strong>Volentio JSD Limited</strong> (registered in England and Wales) and uses <strong>Cloudflare, Fastly, and Gcore</strong> for its multi-CDN service; the selected CDN provider and serving location may vary between requests. jsDelivr states that its CDN partners receive connection data for analytics and security and do not track individual users. See <a href="https://www.jsdelivr.com/terms/privacy-policy" rel="noopener noreferrer">jsDelivr's Privacy Policy</a>.</td>
+            </tr>
+            <tr>
+              <td><strong>Makkah Live Video Stream &amp; Fallback Portal</strong><br /><em>Third-party providers</em><br /><code>cdn-globecast.akamaized.net</code> / <code>aloula.sba.sa</code></td>
+              <td>Plays the Saudi Quran TV live HLS broadcast directly from your device using <code>expo-video</code> (<code>https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8</code>) when you open Makkah Live, with an optional fallback link to Al Oula (<code>https://aloula.sba.sa/en/live/quran</code>).</td>
+              <td>Noor's Railway backend does <strong>not</strong> proxy this stream. When you open Makkah Live, your device requests the stream URL and subsequent HLS manifests and media segments directly from Akamai's delivery hostname (<code>cdn-globecast.akamaized.net</code>), so Akamai can receive your device IP address, requested stream paths, and standard HTTP request metadata (including player/OS user-agent information and request timing). Globecast publicly documents integration with Akamai for OTT/CDN distribution, but the exact contractual and instruction chain (and definitive controller/processor roles) for this particular stream is not publicly verified. If you select the fallback option, <code>https://aloula.sba.sa/en/live/quran</code> opens separately in an in-app browser tab on Android/iOS (falling back to your external browser if necessary). See <a href="https://www.akamai.com/legal/privacy-statement" rel="noopener noreferrer">Akamai's Privacy Statement</a>, <a href="https://www.globecast.com/privacy/" rel="noopener noreferrer">Globecast's Privacy Notice</a>, and the <a href="https://sba.sa/PrivacyPolicy.aspx" rel="noopener noreferrer">Saudi Broadcasting Authority's Privacy Policy</a>.</td>
+            </tr>
+            <tr>
+              <td><strong>Device Reverse Geocoder</strong><br /><em>Third-party / OS-provided service</em></td>
+              <td>Optional conversion of coordinates into a readable city or location label for Prayer Times.</td>
+              <td>Receives your coordinates only after you tap <strong>&ldquo;Use my location&rdquo;</strong> in Prayer Times. Noor uses the device's available reverse-geocoding service, and coordinates may be sent to the provider operating that service under its own privacy terms.</td>
+            </tr>
+            <tr>
+              <td><strong>External Credit / Licence Links</strong><br /><em>Third-party websites</em></td>
+              <td>Source and licence links inside <em>Settings → About &amp; Legal</em> (Wikimedia Commons, Creative Commons, data.gov.in, Internet Archive, SIL OFL).</td>
+              <td>Contacted <strong>only</strong> when you tap a link (Noor does not make background requests to these domains). Governed by each destination website's privacy policy.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        For its active rate-limit coordination with Quran Foundation, Noor's backend uses the <code>qf_rate_limit_state</code> database table, which stores operational timestamps, gate status, and internal request identifiers. It does not contain direct user identifiers, contact details, or saved user profile information.
+      </p>
+    </section>
+
+    <section id="support-email">
+      <h2>8. Support Emails</h2>
+      <p>
+        When you use Noor's <em>Support / Suggest</em> screen, Noor prepares a <code>mailto:</code> link and opens your own email application (such as Gmail or Outlook) with the recipient (<a href="mailto:noorqurandhikr@gmail.com">noorqurandhikr@gmail.com</a>), a subject containing &ldquo;[Noor]&rdquo; and your selected category, and your message pre-filled for you to review.
+      </p>
+      <ul>
+        <li>Noor's app and backend do not store or transmit your draft support message through any backend service. The message remains temporarily in the app while the Support screen is open.</li>
+        <li>No device ID, operating system version, app version, IP address, location, bookmarks, diagnostics, or logs are automatically attached to the email.</li>
+        <li>Nothing is sent unless you choose to press Send inside your email application.</li>
+        <li>If you send an email, it is processed by your email provider and by the email provider hosting Noor's support inbox. Noor receives your email address and whatever information you choose to include.</li>
+        <li>Support emails are used solely to respond to and resolve your enquiry. We keep your email while your enquiry is being handled and delete it <strong>within 90 days after the enquiry is resolved</strong>. An email may be kept longer only where genuinely necessary to comply with a legal obligation or to establish, exercise, or defend a legal claim.</li>
+        <li>You may request earlier deletion of your support email by contacting <a href="mailto:noorqurandhikr@gmail.com">noorqurandhikr@gmail.com</a>.</li>
+      </ul>
+    </section>
+
+    <section id="legal-bases">
+      <h2>9. Legal Bases (UK GDPR &amp; Data Protection Act 2018)</h2>
+      <p>
+        Android permissions and access controls — such as location and notification <strong>runtime permissions</strong>, and exact-alarm <strong>special app access</strong> — are <strong>technical operating-system controls</strong> that let you allow or block access to device capabilities. They are distinct from the legal bases required under the UK GDPR and the Data Protection Act 2018 for processing personal data, and granting an Android permission or special access setting does not automatically mean processing relies on UK GDPR "consent."
+      </p>
+      <p>
+        Where any processing of personal data falls within the scope of the UK GDPR and the Data Protection Act 2018, the items below describe our current <em>working</em> view only — they remain <strong>subject to formal review</strong> (including completion of our written Legitimate Interests Assessment and UK GDPR Article 9 review) and are not yet finally approved as settled legal bases:
+      </p>
+      <ul>
+        <li><strong>Local on-device features (prayer times, Qibla bearing, bookmarks, Dhikr, reminders):</strong> These features are processed inside your device's private app storage to provide functionality you choose to use and are not transmitted to Noor's servers (separate actions such as Prayer Times reverse geocoding or Android device backup are described in Sections 4 and 5). Processing data locally does not by itself remove any applicable UK GDPR considerations where personal data is involved; this distinction remains part of our ongoing review.</li>
+        <li><strong>Backend content proxy &amp; rate limiting (Railway / Quran Foundation API) — Proposed: Legitimate interests (Article 6(1)(f)), subject to Article 9 review:</strong> Ordinary connection metadata is used to deliver requested Quran text, translations, and audio metadata reliably and to protect upstream API availability and service security. Because Quran-related requests combined with an IP address or other identifiable connection metadata could potentially reveal religious beliefs, the applicability of <strong>UK GDPR Article 9 (special category data)</strong> remains unresolved and under formal review before Article 6(1)(f) can be treated as a fully approved basis for this processing.</li>
+        <li><strong>Support emails you choose to send — Proposed: Legitimate interests (Article 6(1)(f)):</strong> Reading, responding to, and resolving enquiries you voluntarily send via your own email app.</li>
+        <li><strong>Third-party providers and device/OS services (device's available reverse-geocoding service, Quran audio CDN, HadeethEnc, jsDelivr, Makkah Live stream/portal, and Google's backup service or another device- or manufacturer-supported backup or transfer mechanism):</strong> When information is sent directly to these providers or handled by device/OS services, their respective privacy documentation may explain how they handle that information and, where disclosed, the legal bases they rely on.</li>
+      </ul>
+      <p>
+        <em>Ongoing legal review:</em> Both our written Legitimate Interests Assessment and our UK GDPR Article 9 review remain in progress and are awaiting formal review and approval by the data controller. The outstanding Article 9 review must consider both (a) Quran-related connection metadata and whether it could reveal or allow inference of religious beliefs in this processing context, and (b) any special-category information that a user might voluntarily include in a support email. Not every Quran request or support email necessarily constitutes special-category data, and no Article 9 condition is asserted here.
+      </p>
+    </section>
+
+    <section id="international-transfers">
+      <h2>10. International Data Transfers</h2>
+      <p>
+        Under the UK GDPR, a <strong>restricted transfer</strong> generally involves transferring personal data to a separate legal entity <strong>outside the United Kingdom</strong>. Transfers to <strong>European Economic Area (EEA)</strong> countries can still be restricted transfers, though they are currently covered by UK adequacy regulations. Transfers to the <strong>United States</strong> may be covered by the UK Extension to the EU-U.S. Data Privacy Framework, but only where the recipient and the particular transfer fall within its scope. Transfers to destinations without applicable UK adequacy coverage require an appropriate safeguard or an applicable exception.
+      </p>
+      <p>
+        <strong>Distinguishing transfer types:</strong> Not every cross-border connection is legally identical. A connection made directly by your device or browser to a third-party service is not automatically a restricted transfer initiated by Noor. We distinguish between: (a) <strong>processor arrangements</strong> entered into by Noor (currently Railway's executed Data Processing Addendum), (b) any personal data processing or routing carried out directly by Noor (such as receiving voluntary support emails in Noor's Gmail-hosted inbox), and (c) <strong>direct device or browser connections</strong> to third-party providers or device/OS services. Where actual controller/processor roles have not been formally established, this policy does not assert definitive legal conclusions.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Service / Provider</th>
+              <th>Connection Type &amp; Destination</th>
+              <th>Framework / Verification Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Railway</strong><br />(<code>divine-acceptance-production.up.railway.app</code>)</td>
+              <td>Noor hosting processor. Service is deployed in <strong>EU West</strong> (EEA; UK adequacy applies to EEA), but Railway's DPA describes primary processing operations in the <strong>United States</strong> and documents application/HTTP logs stored centrally in <strong>US West</strong>.</td>
+              <td>Executed <a href="https://railway.com/legal/dpa" rel="noopener noreferrer">Data Processing Addendum</a>, effective <strong>31 December 2026</strong>, incorporating EU SCCs with the <strong>UK Addendum</strong> (not a standalone UK IDTA). Separately, Railway Corporation holds active <strong>EU-U.S. DPF and UK Extension</strong> certification covering HR and Non-HR data (adequacy regulations). Where a transfer relies on the UK Addendum rather than DPF adequacy regulations, an appropriate UK Transfer Risk Assessment (TRA) / data protection test is required and has <strong>not yet been completed</strong>. On 31 December 2026, Noor's dashboard check confirmed Railway's <strong>Trial Plan</strong>, for which Railway's dashboard documents a <strong>7-day</strong> log-history/visibility window; exact underlying platform log deletion or purge timing is not independently confirmed, so Noor does not claim all logs are deleted after 7 days. Tracing is Off, and no separate logging service or external log-forwarding integration was identified from those dashboard checks. The formal decision on which UK transfer basis (DPF UK Extension, UK Addendum with completed TRA, or both) is relied upon remains under ongoing review, and log-history disclosures will be updated if Noor's Railway plan changes.</td>
+            </tr>
+            <tr>
+              <td><strong>Quran Foundation</strong><br />(<code>apis.quran.foundation</code> / audio CDN)</td>
+              <td>Text/metadata requests go <strong>server-to-server from Railway</strong> (Noor's proxy does not forward your client IP or device user-agent). When you play Quran audio, your device connects <strong>directly</strong> to CDN hostnames selected by Quran Foundation; because Noor currently accepts dynamically returned <code>http://</code> and <code>https://</code> audio URLs, future responses may use other hosts.</td>
+              <td>The currently observed audio CDN operator, <strong>BunnyWay d.o.o.</strong> (BunnyCDN), is based in <strong>Slovenia (EEA)</strong>, and transfers to EEA countries are currently covered by UK adequacy regulations. European CDN PoPs (Germany and France) were observed during our 31 December 2026 check, but actual routing for individual users, origin storage, and backup locations are not fully disclosed (Quran Foundation developer docs also reference AWS as a common infrastructure provider). Noor has <strong>no direct DPA</strong> with BunnyWay or Quran Foundation. Any non-EEA processing, origin/backup regions, customer logging settings, and additional transfer safeguards remain <strong>unverified</strong>, and no DPF coverage is claimed here.</td>
+            </tr>
+            <tr>
+              <td><strong>HadeethEnc</strong><br />(<code>hadeethenc.com</code>)</td>
+              <td>Direct device HTTPS connection. Destination country and hosting location are not publicly disclosed.</td>
+              <td>The legal operator, hosting provider, hosting regions, CDN infrastructure, and international transfer safeguards are not publicly disclosed in the official sources reviewed. The applicable UK transfer position therefore remains <strong>unverified</strong>, and no transfer safeguard is claimed.</td>
+            </tr>
+            <tr>
+              <td><strong>jsDelivr CDN</strong><br />(<code>cdn.jsdelivr.net</code>, Volentio JSD Limited)</td>
+              <td>Direct device HTTPS connection to <code>cdn.jsdelivr.net</code>. Operated by Volentio JSD Limited (registered in England and Wales); multi-CDN routing means the selected provider and serving location may vary between requests.</td>
+              <td>jsDelivr's documented multi-CDN providers include <strong>Cloudflare</strong> and <strong>Fastly</strong> (both publish participation in the EU-U.S. DPF and UK Extension) and <strong>Gcore</strong> (headquartered in Luxembourg, EEA; EEA is currently covered by UK adequacy regulations). A live check on 31 December 2026 observed Fastly caches in Frankfurt and London, but that is only one observed route — the provider and geographic location handling a particular request may vary. Noor uses the <strong>free public CDN</strong> without an account, direct contract, or executed DPA; jsDelivr's commercial DPA and Module 2 EU SCCs do <strong>not</strong> constitute Noor's transfer safeguard (and bare EU SCCs alone do not provide a UK transfer mechanism without an applicable UK Addendum or IDTA). Provider certifications and published terms do not, by themselves, establish the precise contractual transfer arrangements or processing locations for Noor's requests. Precise routing, processing locations, and applicable UK transfer arrangements remain unverified.</td>
+            </tr>
+            <tr>
+              <td><strong>Akamai</strong><br />(streaming CDN hostname <code>cdn-globecast.akamaized.net</code>)</td>
+              <td>Direct device HLS video connection when you open Makkah Live. Global CDN routing may process traffic outside the UK.</td>
+              <td><strong>Akamai Technologies, Inc.</strong> (USA) publishes participation in the <strong>EU-U.S. DPF and UK Extension</strong> (alongside SCCs where applicable), which may cover identifiable IP addresses and network/security logs within its certified scope — do <strong>not</strong> assume that certification definitively governs this stream's processing. Noor has <strong>no direct contract or executed DPA</strong> with Akamai. Exact stream origin, ingest/delivery chain, per-request edge location, log-retention/anonymisation settings, and upstream contractual transfer safeguards cannot be confirmed from public documentation. The upstream contractual chain and applicable UK transfer arrangements remain unverified.</td>
+            </tr>
+            <tr>
+              <td><strong>Globecast</strong><br />(configured stream <code>cdn-globecast.akamaized.net</code>)</td>
+              <td>Direct device HLS video connection when you open Makkah Live. (Globecast's precise contractual split with Akamai and SBA is not verified by Noor.)</td>
+              <td><strong>Globecast Holding</strong> is based in <strong>France (EEA)</strong>, which is currently covered by UK adequacy regulations; however, its published <a href="https://www.globecast.com/privacy/" rel="noopener noreferrer">Privacy Notice</a> acknowledges possible transfers outside the EEA. Noor has <strong>no direct contract or executed DPA</strong> with Globecast. Exact stream origin, ingest/delivery chain, per-request routing, log-retention/anonymisation settings, and upstream contractual transfer safeguards cannot be confirmed from public documentation. Upstream contractual and cross-border transfer arrangements for this stream remain <strong>unverified</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>Al Oula / Saudi Broadcasting Authority (SBA)</strong><br />(<code>https://aloula.sba.sa/en/live/quran</code>)</td>
+              <td>Opened in an in-app browser tab on Android/iOS (with external-browser fallback) when you tap the fallback button inside Makkah Live. Destination: <strong>Saudi Arabia</strong> (no UK adequacy regulation currently identified).</td>
+              <td>SBA is based in <strong>Saudi Arabia</strong>, outside UK adequacy coverage. Noor has <strong>no direct contract or executed DPA</strong> with SBA, and the upstream contractual/transfer chain between SBA, Globecast, and Akamai for the stream cannot be confirmed from public documentation. SBA publishes a privacy policy at <a href="https://sba.sa/PrivacyPolicy.aspx" rel="noopener noreferrer">https://sba.sa/PrivacyPolicy.aspx</a> covering visitor data under Saudi regulations.</td>
+            </tr>
+            <tr>
+              <td><strong>Device reverse-geocoding service</strong></td>
+              <td>Triggered only after you tap <strong>&ldquo;Use my location&rdquo;</strong> in Prayer Times. The provider (and destination country) depends on your device/OS configuration — Noor does <strong>not</strong> specifically select Google.</td>
+              <td>Governed by the privacy terms of whichever device/OS reverse-geocoding backend service is installed on your device (typically provided by platform services on Google-certified Android devices, though availability and providers vary by device).</td>
+            </tr>
+            <tr>
+              <td><strong>Android backup or transfer provider</strong></td>
+              <td>When enabled on your device, eligible private app data may be backed up or transferred using <strong>Google's backup service or another device- or manufacturer-supported backup or transfer mechanism</strong> (Section 5).</td>
+              <td>Governed by the applicable backup or transfer provider's own terms, retention policies, and settings. Android's active backup transport varies by device and manufacturer (commonly Google's backup service or device-to-device migration, with Auto Backup subject to Android system limits such as a 25 MB per-app cloud backup limit). Do not assume Google's DPF listing applies to non-Google providers or every Android backup flow.</td>
+            </tr>
+            <tr>
+              <td><strong>Support email — Gmail (Google LLC) &amp; your email provider</strong><br />(<code>noorqurandhikr@gmail.com</code>)</td>
+              <td>Voluntary support emails are processed by your own email provider and by <strong>Gmail</strong>, which hosts Noor's support inbox. Routing depends on both email providers and may involve transfers outside the UK.</td>
+              <td>Google LLC holds active <strong>EU-U.S. DPF and UK Extension</strong> certification covering HR and Non-HR data across its consumer and business products and services (see <a href="https://policies.google.com/privacy/frameworks" rel="noopener noreferrer">Google's Data Transfer Frameworks</a>). However, Noor uses a <strong>consumer <code>@gmail.com</code> inbox</strong> (not a negotiated Google Workspace DPA), and sender-side email routing depends on the email provider you choose. Final controller review of relying on Google LLC's DPF/UK Extension for a consumer <code>@gmail.com</code> inbox remains under ongoing review alongside the Legitimate Interests Assessment.</td>
+            </tr>
+            <tr>
+              <td><strong>External credit / licence links</strong><br />(<em>Settings → About &amp; Legal</em>)</td>
+              <td>If you tap an external credit or licence link (Wikimedia Commons, Creative Commons, data.gov.in, Internet Archive, SIL OFL), your browser connects directly to that external website (Section 7).</td>
+              <td>Noor makes no background requests to these sites and does not control their subsequent processing or international data handling.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        <strong>Summary of unverified or pending transfer details:</strong> Railway's formal UK transfer-basis decision (and TRA if relying on the UK Addendum), Quran Foundation audio CDN regions/safeguards, HadeethEnc operator/hosting regions/safeguards, jsDelivr public-CDN routing/terms, Akamai upstream stream contract scope, Globecast stream routing/transfer arrangements, and final controller review of consumer Gmail reliance all remain unverified or pending formal review. (SBA's privacy policy URL at <a href="https://sba.sa/PrivacyPolicy.aspx" rel="noopener noreferrer">https://sba.sa/PrivacyPolicy.aspx</a> was verified live on 31 December 2026; upstream stream contract arrangements between SBA, Globecast, and Akamai remain unverified.) Please consult each provider's privacy documentation linked in Section 7 for the latest details.
+      </p>
+    </section>
+
+    <section id="retention-security-deletion">
+      <h2>11. Retention, Security &amp; Deletion</h2>
+      <h3>Retention &amp; Deletion</h3>
+      <ul>
+        <li><strong>Local device data:</strong> Kept on your device until you change or remove it inside the app (for example, removing a bookmark, resetting a Dhikr counter, disabling prayer notifications, or changing your saved location — note there is no standalone &ldquo;delete all app data&rdquo; button inside Noor). Clearing Noor's app storage in Android Settings or uninstalling Noor normally removes Noor's private on-device app data (including cached data and scheduled local notifications), though external Android backups created beforehand may remain (see below).</li>
+        <li><strong>Android Auto Backup:</strong> Eligible app data may be backed up or transferred through <strong>Google's backup service or another device- or manufacturer-supported backup or transfer mechanism</strong> (Section 5). Uninstalling Noor does <strong>not</strong> necessarily delete an existing external backup created before uninstall. Backup retention, deletion, and settings depend on the relevant provider and device — and turning off backup or deleting an existing backup may affect your whole device backup or other apps rather than Noor alone.</li>
+        <li><strong>Support emails:</strong> Kept while your enquiry is being handled and deleted <strong>within 90 days after the enquiry is resolved</strong>. Emails are kept longer only where genuinely necessary to comply with a legal obligation or to establish, exercise, or defend a legal claim. You can also ask us to delete an email thread sooner by writing to <a href="mailto:noorqurandhikr@gmail.com">noorqurandhikr@gmail.com</a>. Noor cannot delete copies in your own email account or control how your email provider or Gmail handles internal Trash or backup retention after deletion. Google 2-Step Verification is enabled for <code>noorqurandhikr@gmail.com</code>, and a weekly Sunday review reminder is configured in Google Calendar. The recurring 90-day manual deletion procedure has not yet been tested operationally.</li>
+        <li><strong>Hosting platform logs &amp; backend data:</strong> Railway's platform observability automatically collects application logs, build logs, metrics, HTTP requests, DNS, and network flows (Tracing is Off; our 31 December 2026 dashboard check showed only the Noor backend, MySQL, and volume services, with no separate logging service such as Vector, Fluent Bit, or Datadog visible and no external log-forwarding integration identified from those checks — no claim is made beyond what those dashboard checks establish). Noor is currently on Railway's <strong>Trial Plan</strong>, for which Railway's dashboard documents a <strong>7-day</strong> log-history/visibility window; exact underlying platform log deletion or purge timing is not independently confirmed, so Noor does not claim that all logs are deleted after 7 days. Platform logs are governed by Railway's applicable policies and Data Processing Addendum. Noor's active <code>qf_rate_limit_state</code> table stores operational timestamps, gate status, and internal request identifiers. It does not contain direct user identifiers, contact details, or saved user profile information. A dormant legacy <code>users</code> table still exists in the production database (<code>railway</code>); when checked via <code>SELECT COUNT(*) FROM users;</code> on 31 December 2026, it contained zero rows.</li>
+        <li><strong>Third-party providers:</strong> Depending on which features or optional links you actually access, external API/CDN, streaming, reverse-geocoding, backup, or email providers may independently retain request metadata or data they receive. Not every provider receives personal data during ordinary app use, and Noor cannot access or directly delete information held independently by those external providers.</li>
+      </ul>
+      <h3>Security</h3>
+      <p>
+        Noor's configured API and content endpoints use <strong>HTTPS</strong>. However, dynamically supplied Quran audio URLs returned by Quran Foundation currently accept either <code>http://</code> or <code>https://</code>, so encryption cannot be guaranteed for every audio connection unless enforced in a future update. API credentials used by Noor's backend to access Quran Foundation are kept strictly on the server and are never included in the mobile app. Local app data is kept inside Android's private app storage — both <code>AsyncStorage</code> and the Android widget's private <code>SharedPreferences</code> — which are intended for ordinary app preferences, bookmarks, and playback/diagnostic state rather than high-sensitivity secrets.
+      </p>
+    </section>
+
+    <section id="children">
+      <h2>12. Children's Privacy</h2>
+      <p>
+        Noor is a general-audience Islamic religious and educational app and is not specifically designed for or directed at children. However, because Noor offers general religious content, it may occasionally be accessed by people under 18 (including with family guidance).
+      </p>
+      <p>
+        In line with data minimisation principles, Noor does not create user accounts, display advertising, run analytics or profiling, or intentionally collect personal information directly from users (including children) inside the app. As described in Sections 4, 5, and 7, Noor may still access foreground location in memory while Qibla is open (without saving those coordinates in Qibla), process optional local GPS coordinates when a user taps <strong>&ldquo;Use my location&rdquo;</strong> in Prayer Times, handle ordinary network request/response metadata when loading online content, and include eligible local data in Android backup or transfer mechanisms if enabled on the device.
+      </p>
+      <p>
+        The UK Information Commissioner's Office <strong>Age Appropriate Design Code (Children's Code)</strong> is not automatically inapplicable simply because an app is not specifically designed for children. An applicability assessment under the Children's Code — and any necessary child-focused design review — remains under ongoing review.
+      </p>
+      <p>
+        If a child or a parent/guardian has voluntarily sent personal information to Noor via email, please contact <a href="mailto:noorqurandhikr@gmail.com">noorqurandhikr@gmail.com</a> so we can review and delete it where appropriate, subject to any applicable legal obligation or legal-claims exception. Noor cannot remove copies stored in the sender's own email account or held independently by email providers (see Sections 8 and 11).
+      </p>
+    </section>
+
+    <section id="your-rights">
+      <h2>13. Your Privacy Rights</h2>
+      <p>
+        Under the UK GDPR and the Data Protection Act 2018 (and comparable privacy laws where applicable), you may have rights regarding personal data we hold about you. These rights are not absolute and are subject to applicable legal conditions and exemptions. Depending on the circumstances, they include the right to:
+      </p>
+      <ul>
+        <li><strong>Access</strong> personal data we hold about you (such as support emails you have sent), and request <strong>correction</strong> (rectification) of inaccurate information.</li>
+        <li><strong>Erasure (deletion)</strong>, <strong>restriction</strong> of processing, or to <strong>object</strong> to certain processing (for example, where legitimate interests is relied upon).</li>
+        <li><strong>Data portability</strong>, which applies only where its legal conditions are met — generally concerning personal data you have provided to us, where processing is based on consent or contract and is carried out by automated means.</li>
+        <li><strong>Withdraw UK GDPR consent</strong> at any time, where consent is relied upon as the legal basis for processing.</li>
+        <li><strong>Lodge a complaint</strong> with the UK data protection supervisory authority, the <strong>Information Commissioner's Office (ICO)</strong>, at <a href="https://ico.org.uk/" rel="noopener noreferrer">https://ico.org.uk/</a>.</li>
+      </ul>
+      <p>
+        <strong>Automated decision-making and profiling:</strong> Based on Noor's current implementation, Noor does not carry out profiling or automated decision-making producing legal or similarly significant effects inside the app or its backend.
+      </p>
+      <p>
+        <strong>Android device controls are separate from UK GDPR rights:</strong> You can manage optional device controls at any time in your Android settings — including location and notification <strong>runtime permissions</strong> (where applicable) and exact-alarm <strong>special app access</strong> (<code>SCHEDULE_EXACT_ALARM</code>, which is not a runtime permission). Changing or withdrawing an Android permission or special access setting is a technical operating-system control and is not automatically the same as withdrawing UK GDPR consent.
+      </p>
+      <p>
+        <strong>Managing local data &amp; limits on fulfilment:</strong> Your bookmarks, Dhikr counts, preferences, and saved prayer location are stored in private app storage on your device — <em>however</em>, eligible data may also be included in Android backup or device-transfer mechanisms if enabled on your device (see Sections 5, 10, and 11). You can manage or remove individual items through Noor where available (or clear Noor's app storage / uninstall the app via Android settings; there is no standalone &ldquo;delete all app data&rdquo; button inside Noor). Noor cannot directly delete information held independently by external providers (such as backup/transfer providers, Railway platform-managed logs, API/CDN/streaming/geocoding services, or your email provider), and because Noor has no user accounts or app-level request logging, Noor cannot promise to fulfil requests regarding information it does not hold or cannot reasonably identify (such as unlinked Railway platform logs that Noor cannot associate with your email request).
+      </p>
+      <p>
+        <strong>How to make a request &amp; response timeframe:</strong> To exercise any applicable privacy rights regarding personal data we hold about you (or to ask privacy questions), contact <a href="mailto:noorqurandhikr@gmail.com">noorqurandhikr@gmail.com</a>. We may ask for proportionate additional information where reasonably necessary to verify your identity (for example, confirming the request comes from the email address used to contact us). We aim to respond <strong>without undue delay and generally within one month</strong> of receiving the request. Where a request is complex or numerous, that deadline may be extended by up to <strong>two additional months</strong>, and we will inform you of the extension and the reasons for it within the first month.
+      </p>
+    </section>
+
+    <section id="changes-contact">
+      <h2>14. Policy Changes &amp; Contact</h2>
+      <p>
+        We may update this Privacy Policy from time to time if Noor adds new features, changes third-party providers, or needs to reflect legal requirements. Any update will be published on this page with a revised <strong>Effective date</strong> at the top.
+      </p>
+      <p>
+        <strong>Questions or privacy requests?</strong><br />
+        Email: <a href="mailto:noorqurandhikr@gmail.com">noorqurandhikr@gmail.com</a><br />
+        App: Noor: Quran &amp; Dhikr (<code>com.noorapp.android</code>)
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>
+        &copy; 2026 Noor: Quran &amp; Dhikr. This page is a standalone static document containing no JavaScript, no cookies, no analytics, and no tracking scripts.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
