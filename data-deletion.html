@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Data Deletion Request — Noor: Quran &amp; Dhikr</title>
+  <meta name="description" content="How to delete locally stored app data and request deletion of personal data for Noor: Quran &amp; Dhikr (Android package com.noorapp.android)." />
+  <meta name="referrer" content="no-referrer" />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8f6f0;
+      --surface: #ffffff;
+      --ink: #162422;
+      --muted: #4c5f5c;
+      --line: #d9e0dc;
+      --accent: #0b3d38;
+      --accent-soft: #e6f0ed;
+      --gold: #9a7a34;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c1716;
+        --surface: #122321;
+        --ink: #edf3f1;
+        --muted: #b0c2be;
+        --line: #233b37;
+        --accent: #7cc9bd;
+        --accent-soft: #17302c;
+        --gold: #dfc27c;
+      }
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--accent);
+      color: #ffffff;
+      padding: 0.75rem 1rem;
+      z-index: 100;
+    }
+
+    .skip-link:focus {
+      left: 1rem;
+      top: 1rem;
+    }
+
+    header {
+      background: #0b3d38;
+      color: #f8f6f0;
+      padding: 2.5rem 1.25rem 2rem;
+      border-bottom: 3px solid #c9a961;
+    }
+
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .brand {
+      display: inline-block;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #e4c986;
+      margin-bottom: 0.5rem;
+    }
+
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: clamp(1.75rem, 4vw, 2.3rem);
+      line-height: 1.2;
+      font-weight: 700;
+    }
+
+    .meta {
+      margin: 0;
+      font-size: 0.95rem;
+      color: #d5e3df;
+    }
+
+    .header-nav {
+      margin: 1rem 0 0;
+      font-size: 0.92rem;
+    }
+
+    .header-nav a {
+      color: #f4dfab;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    main {
+      padding: 1.75rem 1.25rem 3rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 1.35rem 1.4rem;
+      margin-bottom: 1.25rem;
+    }
+
+    nav.toc h2 {
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin: 0 0 0.75rem;
+    }
+
+    nav.toc ol {
+      margin: 0;
+      padding-left: 1.25rem;
+      columns: 1;
+    }
+
+    @media (min-width: 620px) {
+      nav.toc ol {
+        columns: 2;
+        column-gap: 2rem;
+      }
+    }
+
+    nav.toc li {
+      margin-bottom: 0.25rem;
+      font-size: 0.95rem;
+    }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 1.35rem 1.4rem;
+      margin-bottom: 1.25rem;
+    }
+
+    h2 {
+      margin: 0 0 0.75rem;
+      font-size: 1.25rem;
+      line-height: 1.3;
+      color: var(--accent);
+    }
+
+    h3 {
+      margin: 1.1rem 0 0.4rem;
+      font-size: 1.02rem;
+      color: var(--ink);
+    }
+
+    p {
+      margin: 0 0 0.85rem;
+    }
+
+    p:last-child, ul:last-child, ol:last-child {
+      margin-bottom: 0;
+    }
+
+    ul, ol {
+      margin: 0 0 0.85rem;
+      padding-left: 1.25rem;
+    }
+
+    li {
+      margin-bottom: 0.4rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    a:hover, a:focus {
+      color: var(--gold);
+    }
+
+    .cta-box {
+      background: var(--accent-soft);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 1rem 1.15rem;
+      margin: 0.9rem 0;
+    }
+
+    .cta-link {
+      display: inline-block;
+      margin-top: 0.5rem;
+      background: #0b3d38;
+      color: #f8f6f0;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 0.6rem 1.1rem;
+      border-radius: 8px;
+      border: 1px solid #c9a961;
+    }
+
+    .cta-link:hover, .cta-link:focus {
+      background: #14534c;
+      color: #ffffff;
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.75rem;
+      margin-top: 0.5rem;
+    }
+
+    @media (min-width: 600px) {
+      .summary-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .summary-item {
+      background: var(--accent-soft);
+      border-radius: 10px;
+      padding: 0.8rem 0.95rem;
+      font-size: 0.94rem;
+    }
+
+    .summary-item strong {
+      display: block;
+      margin-bottom: 0.15rem;
+      color: var(--accent);
+    }
+
+    .note {
+      border-left: 3px solid #c9a961;
+      padding: 0.6rem 0.95rem;
+      background: var(--accent-soft);
+      border-radius: 0 8px 8px 0;
+      margin: 0.85rem 0;
+      font-size: 0.94rem;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin: 0.75rem 0 0.25rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      min-width: 520px;
+    }
+
+    th, td {
+      text-align: left;
+      vertical-align: top;
+      padding: 0.65rem 0.7rem;
+      border-bottom: 1px solid var(--line);
+    }
+
+    th {
+      background: var(--accent-soft);
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 1.5rem 1.25rem 2.5rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--accent-soft);
+      padding: 0.1rem 0.35rem;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header>
+    <div class="wrap">
+      <span class="brand">Noor · Quran &amp; Dhikr</span>
+      <h1>Data Deletion Request</h1>
+      <p class="meta">
+        Last updated: <strong>1 January 2027</strong> &middot;
+        Android package: <code>com.noorapp.android</code> &middot;
+        Contact: <a href="mailto:noorqurandhikr@gmail.com" style="color:#f4dfab;">noorqurandhikr@gmail.com</a>
+      </p>
+      <p class="header-nav">
+        Related document: <a href="https://ervis29.github.io/noor-privacy/">Privacy Policy for Noor: Quran &amp; Dhikr</a>
+      </p>
+    </div>
+  </header>
+
+  <main id="main-content" class="wrap">
+    <div class="card" aria-label="Deletion overview">
+      <p>
+        This page explains how to delete data associated with <strong>Noor: Quran &amp; Dhikr</strong> (Android package <code>com.noorapp.android</code>), including what you can clear directly on your device, how to request deletion of support emails sent to us at <a href="mailto:noorqurandhikr@gmail.com">noorqurandhikr@gmail.com</a>, and what data cannot be selectively deleted or identified.
+      </p>
+      <div class="summary-grid">
+        <div class="summary-item">
+          <strong>No account to delete</strong>
+          Noor does not have user accounts, sign-in, profiles, or cloud-synced user storage.
+        </div>
+        <div class="summary-item">
+          <strong>Local app data</strong>
+          Cleared by removing items in the app, clearing app storage in Android Settings, or uninstalling Noor.
+        </div>
+        <div class="summary-item">
+          <strong>Support emails</strong>
+          Intended retention is up to 90 days after resolution (manual deletion procedure pending operational verification). Earlier deletion can be requested at <code>noorqurandhikr@gmail.com</code> (subject to legal exceptions).
+        </div>
+        <div class="summary-item">
+          <strong>Server logs &amp; third parties</strong>
+          Railway confirmed 90-day retention for HTTP access logs, which cannot be selectively deleted; external providers manage their own logs.
+        </div>
+      </div>
+    </div>
+
+    <nav class="card toc" aria-label="Table of contents">
+      <h2>Contents</h2>
+      <ol>
+        <li><a href="#how-to-request">How to Request Data Deletion (Step by Step)</a></li>
+        <li><a href="#support-emails">Support Emails &amp; Retention</a></li>
+        <li><a href="#local-data">Clearing Locally Stored App Data</a></li>
+        <li><a href="#android-backup">Android Auto Backup &amp; External Copies</a></li>
+        <li><a href="#railway-logs">Railway Server Logs &amp; Backend Data</a></li>
+        <li><a href="#third-party">Third-Party Provider Data &amp; Limitations</a></li>
+        <li><a href="#rights-contact">Your Rights, Timeframes &amp; Contact</a></li>
+      </ol>
+    </nav>
+
+    <section id="how-to-request">
+      <h2>1. How to Request Data Deletion (Step by Step)</h2>
+      <p>
+        Because <strong>Noor: Quran &amp; Dhikr</strong> does not create user accounts or collect personal profiles inside the app, there is no account deletion flow. Follow the steps below depending on what data you want to remove:
+      </p>
+      <ol>
+        <li><strong>Delete data stored on your phone:</strong> Remove individual items inside Noor where available, clear Noor's app storage in Android Settings, or uninstall Noor (see <a href="#local-data">Section 3</a>).</li>
+        <li><strong>Check external Android backups (if enabled):</strong> If your device backs up app data externally, review your device or backup provider settings (see <a href="#android-backup">Section 4</a>).</li>
+        <li><strong>Request deletion of support emails or ask about personal data held by Noor:</strong> Email <a href="mailto:noorqurandhikr@gmail.com">noorqurandhikr@gmail.com</a> with:
+          <ul>
+            <li>The subject line <code>[Noor] Data Deletion Request</code>.</li>
+            <li>The email address you previously used to contact Noor (ideally send the request from that same email address).</li>
+            <li>A brief description of the email thread(s) or personal data you want deleted (do not send passwords or unnecessary sensitive information).</li>
+          </ul>
+        </li>
+        <li><strong>Verification (where reasonably necessary):</strong> If needed to protect privacy, we may ask for proportionate confirmation that the request comes from the person who sent the original email (for example, confirming from the same email address).</li>
+        <li><strong>Review &amp; response:</strong> We will review your request, handle deletion of eligible emails from Noor's support inbox manually where no legal exception applies, and aim to respond <strong>without undue delay and generally within one month</strong> of receiving your request in line with UK GDPR statutory timeframes (see <a href="#rights-contact">Section 7</a> for complex requests and complaints).</li>
+      </ol>
+      <div class="cta-box">
+        <strong>Submit a data deletion request by email</strong><br />
+        Service: Noor: Quran &amp; Dhikr (<code>com.noorapp.android</code>)<br />
+        Email: <a href="mailto:noorqurandhikr@gmail.com">noorqurandhikr@gmail.com</a><br />
+        <a class="cta-link" href="mailto:noorqurandhikr@gmail.com?subject=%5BNoor%5D%20Data%20Deletion%20Request">Open Email Request</a>
+      </div>
+    </section>
+
+    <section id="support-emails">
+      <h2>2. Support Emails &amp; Retention</h2>
+      <p>
+        When you use Noor's <em>Support / Suggest</em> screen, the app opens your own email client with a pre-filled draft addressed to <a href="mailto:noorqurandhikr@gmail.com">noorqurandhikr@gmail.com</a>. Noor's app and backend do not store your draft message, and Noor does not automatically attach your device ID, operating system version, app version, IP address, location, bookmarks, diagnostics, or logs.
+      </p>
+      <ul>
+        <li><strong>What can be deleted:</strong> Support emails you voluntarily sent to Noor's inbox (including your email address, subject line, message content, and any attachments you chose to include).</li>
+        <li><strong>Intended retention period (pending operational verification):</strong> Support emails are kept while your enquiry is being handled, with a stated target of deleting them <strong>within 90 days after the enquiry is resolved</strong>. However, the recurring manual 90-day deletion procedure (covering Inbox, Sent, Archive, and Trash) has <strong>not yet been operationally tested or verified</strong>, so Noor does not yet treat that timeframe as an operationally verified guarantee.</li>
+        <li><strong>Earlier deletion requests:</strong> You can request earlier deletion of your email thread(s) by emailing <a href="mailto:noorqurandhikr@gmail.com">noorqurandhikr@gmail.com</a>. Requests are handled manually subject to verification and any legal exceptions.</li>
+        <li><strong>Legal exceptions:</strong> An email may be retained longer only where genuinely necessary to comply with a legal obligation or to establish, exercise, or defend a legal claim.</li>
+        <li><strong>Copies outside Noor's control:</strong> Noor cannot delete copies stored in your own email account (such as your Sent folder) and cannot control how your email provider or Gmail (Google LLC) handles internal Trash or backup retention after deletion.</li>
+      </ul>
+      <p class="note">
+        <strong>Operational verification notice:</strong> Deletion requests for Noor's support inbox are handled manually, and the recurring 90-day deletion procedure has not yet been operationally tested. Noor does not guarantee instantaneous physical erasure or confirm exact internal purge timing on Gmail or other email-provider infrastructure.
+      </p>
+    </section>
+
+    <section id="local-data">
+      <h2>3. Clearing Locally Stored App Data</h2>
+      <p>
+        Your personal app state is stored privately on your device (in <code>AsyncStorage</code> and, on Android, private <code>SharedPreferences</code> for home-screen widgets and media controls). Noor does <strong>not</strong> upload this data to its servers and does not currently include a standalone &ldquo;delete all app data&rdquo; button inside the app.
+      </p>
+      <p>Locally stored items include:</p>
+      <ul>
+        <li>Saved Quran verse bookmarks, last-read Surah/verse position, and daily reading progress.</li>
+        <li>Saved Hadith bookmarks.</li>
+        <li>Dhikr counters, continuous counter value, and local reminder schedules.</li>
+        <li>Prayer preferences, cached prayer times, notification settings, alert sound selections, and any Prayer Times location you selected (city label and coordinates, whether chosen manually or via GPS).</li>
+        <li>App, theme, language, Arabic script, translation, and Quran audio preferences.</li>
+        <li>Android widget state, playback state, and the local read-only media-session diagnostic log viewable inside Settings.</li>
+      </ul>
+      <p>
+        <em>Note on Qibla:</em> Compass, magnetometer, and foreground GPS readings used while the Qibla screen is open remain in device memory only and are not saved by Qibla.
+      </p>
+      <h3>How to clear local data on Android</h3>
+      <ol>
+        <li><strong>Remove specific items in the app:</strong> You can delete individual bookmarks, reset Dhikr counters, disable prayer notifications, or change your saved Prayer Times location inside Noor.</li>
+        <li><strong>Clear all Noor app storage (without uninstalling):</strong> Open Android <strong>Settings → Apps → Noor → Storage &amp; cache → Clear storage</strong> (exact menu names vary by Android version and manufacturer). This normally removes Noor's private on-device app data, cached data, and scheduled local notifications.</li>
+        <li><strong>Uninstall Noor:</strong> Uninstalling the app normally removes Noor's private on-device app data and scheduled local notifications from your device.</li>
+      </ol>
+      <p>
+        Because Noor never receives this local data on its servers, our team cannot remotely view or erase it for you.
+      </p>
+    </section>
+
+    <section id="android-backup">
+      <h2>4. Android Auto Backup &amp; External Copies</h2>
+      <p>
+        Noor currently leaves Android Auto Backup enabled (<code>android:allowBackup="true"</code>). Depending on your device settings, Android version, and backup service, eligible private app data — including bookmarks, Dhikr counts, preferences, cached prayer times, saved Prayer Times location coordinates, and eligible widget/diagnostic settings — may be backed up or transferred through <strong>Google's backup service or another device- or manufacturer-supported backup or transfer mechanism</strong>.
+      </p>
+      <ul>
+        <li><strong>Uninstalling or clearing storage</strong> does <strong>not</strong> necessarily delete an existing external backup created earlier.</li>
+        <li><strong>Backup retention and deletion</strong> depend on the relevant backup provider and device settings. On some Android devices, turning off backup or deleting an existing backup affects your whole device backup or multiple apps rather than Noor alone.</li>
+        <li><strong>Noor cannot access or delete</strong> backups stored externally by Google or your device manufacturer.</li>
+      </ul>
+    </section>
+
+    <section id="railway-logs">
+      <h2>5. Railway Server Logs &amp; Backend Data</h2>
+      <p>
+        Noor uses a backend proxy hosted on <strong>Railway</strong> (<code>divine-acceptance-production.up.railway.app</code>) to relay Quran text, translations, reciter lists, and audio URL metadata from Quran Foundation. Audio bytes and Makkah Live video do <strong>not</strong> pass through Railway.
+      </p>
+      <ul>
+        <li><strong>What Railway HTTP access logs record:</strong> Railway Support has confirmed that platform-level HTTP access logs automatically record <strong>full client IP address</strong>, <strong>User-Agent string</strong>, and <strong>HTTP method, host, request path, status, and timing</strong>.</li>
+        <li><strong>What is excluded from HTTP access logs:</strong> Railway Support confirmed that <strong>query parameters</strong>, full request headers, and cookie values are <strong>excluded</strong> from these HTTP access logs. (Noor's own audit found no application logging or tracing recording query parameters, and Tracing was Off in our 31 December 2026 dashboard check. However, Noor does not claim query parameters are excluded from every possible Railway logging or tracing mechanism.)</li>
+        <li><strong>Storage location &amp; retention:</strong> Railway Support confirmed that these HTTP access logs are stored in <strong>US West</strong> with a <strong>90-day retention period</strong>.</li>
+        <li><strong>Why individual log entries cannot be deleted or identified:</strong> Railway Support confirmed that <strong>individual HTTP access-log entries cannot be selectively deleted or redacted</strong>. In addition, because Noor has no user accounts and no app-level request logging, Noor cannot reliably link your name or email address to unlinked Railway HTTP access-log entries to identify or delete specific requests.</li>
+        <li><strong>API routes &amp; legacy compatibility:</strong> Updated generic Quran API routes (<code>/api/qf/verses</code>, <code>/api/qf/chapter-audio</code>, <code>/api/qf/verse-audio</code>) keep Surah, verse, and reciter identifiers out of HTTP access-log paths. Legacy parameterised routes remain temporarily enabled for compatibility with Android version <code>1.0.0</code> and can still expose those identifiers in logged paths until retired.</li>
+        <li><strong>Backend database:</strong> Noor's active <code>qf_rate_limit_state</code> table stores only operational timestamps, gate status, and internal request identifiers — not direct user identifiers, contact details, or saved user profile information.</li>
+        <li><strong>Railway's roles &amp; policies:</strong> Railway acts as Noor's hosting processor under its executed <a href="https://railway.com/legal/dpa" rel="noopener noreferrer">Data Processing Addendum</a> for customer personal data processed on Noor's behalf, and processes Company Usage Data as an independent controller under its <a href="https://railway.com/legal/privacy" rel="noopener noreferrer">Privacy Policy</a>.</li>
+      </ul>
+    </section>
+
+    <section id="third-party">
+      <h2>6. Third-Party Provider Data &amp; Limitations</h2>
+      <p>
+        Depending on which features or optional links you use, third-party providers receive standard network request metadata (such as your IP address, requested URL/path, and default player/OS user-agent string) directly from your device or through Noor's backend. <strong>Noor has no access to those providers' logs and cannot delete data held independently by them.</strong> Noor also does not promise specific log-retention periods for external providers where those periods are not confirmed.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Provider / Service</th>
+              <th>What It May Receive &amp; Retention / Deletion Limitation</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Quran Foundation API &amp; Audio CDN</strong><br />(e.g., BunnyCDN / BunnyWay d.o.o., Slovenia)</td>
+              <td>Quran text/metadata requests pass through Railway using Noor's fixed service user-agent (your client IP and device user-agent are not forwarded). When you play Quran audio, your device connects directly over HTTPS to CDN hostnames returned by Quran Foundation, and audio paths can contain the reciter name and Surah or verse number. Bunny.net documents default IP anonymisation in raw request logs unless a customer disables it, but Noor has no direct DPA with BunnyWay or Quran Foundation and cannot verify Quran Foundation's actual logging settings, retention period, or whether anonymisation remains enabled; future audio URLs may also use other hosts. See <a href="https://bunny.net/privacy/" rel="noopener noreferrer">Bunny.net Privacy Policy</a> and the official <a href="https://quran.foundation/" rel="noopener noreferrer">Quran Foundation website</a> (published contact: <a href="mailto:info@quran.foundation">info@quran.foundation</a>; no canonical public privacy-policy URL could be verified).</td>
+            </tr>
+            <tr>
+              <td><strong>HadeethEnc</strong><br />(<code>hadeethenc.com</code>)</td>
+              <td>Direct HTTPS requests for Hadith JSON (standard HTTP metadata and selected language, category, or entry IDs). No official public privacy policy or API data-protection notice could be identified, and retention or deletion procedures are not publicly disclosed. Published contact: <a href="mailto:info@hadeethenc.com">info@hadeethenc.com</a>.</td>
+            </tr>
+            <tr>
+              <td><strong>jsDelivr CDN</strong><br />(<code>cdn.jsdelivr.net</code>, Volentio JSD Limited)</td>
+              <td>Direct HTTPS requests for static Hadith JSON files (IP address, requested collection/section/language path, and standard HTTP metadata) served via Cloudflare, Fastly, or Gcore. Noor uses the free public CDN without an account or DPA and cannot access or delete CDN logs. See <a href="https://www.jsdelivr.com/terms/privacy-policy" rel="noopener noreferrer">jsDelivr's Privacy Policy</a>.</td>
+            </tr>
+            <tr>
+              <td><strong>Makkah Live &amp; Al Oula Fallback</strong><br />(Akamai / Globecast / SBA)</td>
+              <td>Opening Makkah Live connects your device directly to Akamai's delivery hostname (<code>cdn-globecast.akamaized.net</code>), exposing IP address, stream paths, player/OS user-agent, and request timing. Opening the optional Al Oula fallback (<code>https://aloula.sba.sa/en/live/quran</code>) loads SBA's portal separately. Noor has no direct contract or DPA with Akamai, Globecast, or SBA and cannot confirm or delete their logs. See <a href="https://www.akamai.com/legal/privacy-statement" rel="noopener noreferrer">Akamai's Privacy Statement</a>, <a href="https://www.globecast.com/privacy/" rel="noopener noreferrer">Globecast's Privacy Notice</a>, and the <a href="https://sba.sa/PrivacyPolicy.aspx" rel="noopener noreferrer">SBA Privacy Policy</a>.</td>
+            </tr>
+            <tr>
+              <td><strong>Device Reverse Geocoder</strong></td>
+              <td>Triggered only when you tap <strong>&ldquo;Use my location&rdquo;</strong> in Prayer Times. Coordinates may be sent to your device's available reverse-geocoding service (provider varies by device/OS). Noor cannot access or delete records held by that service.</td>
+            </tr>
+            <tr>
+              <td><strong>Gmail (Google LLC) &amp; Your Email Provider</strong></td>
+              <td>Processes voluntary support emails sent to <code>noorqurandhikr@gmail.com</code>. Noor can delete messages from its own inbox (subject to legal exceptions), but cannot delete your Sent copy or control internal Trash or backup retention at Gmail or your email provider. See <a href="https://policies.google.com/privacy/frameworks" rel="noopener noreferrer">Google's Data Transfer Frameworks</a>.</td>
+            </tr>
+            <tr>
+              <td><strong>Android Backup / Transfer Provider</strong></td>
+              <td>Manages optional device backups and transfers under its own privacy, retention, and deletion settings (see <a href="#android-backup">Section 4</a>). Noor cannot access or delete external backups.</td>
+            </tr>
+            <tr>
+              <td><strong>External Credit / Licence Links</strong></td>
+              <td>Websites linked inside <em>Settings → About &amp; Legal</em> are contacted only if you tap them and are governed by their own privacy and deletion policies.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="rights-contact">
+      <h2>7. Your Rights, Timeframes &amp; Contact</h2>
+      <p>
+        Under the UK GDPR and the Data Protection Act 2018 (and comparable laws where applicable), you may have rights to request access, rectification, erasure (deletion), restriction, objection, or data portability where applicable legal conditions are met. These rights are subject to legal conditions and exemptions, and Noor cannot fulfil deletion requests for data it does not hold, cannot reasonably identify, or cannot lawfully or technically remove from independent third-party systems.
+      </p>
+      <ul>
+        <li><strong>Response timeframe:</strong> We aim to respond <strong>without undue delay and generally within one month</strong> of receiving your request. For complex or numerous requests, this may be extended by up to <strong>two additional months</strong>, and we will tell you why within the first month.</li>
+        <li><strong>Complaints:</strong> If you are unhappy with how we handle a deletion or privacy request, you can complain to the UK Information Commissioner's Office (ICO) at <a href="https://ico.org.uk/" rel="noopener noreferrer">https://ico.org.uk/</a>.</li>
+        <li><strong>Full Privacy Policy:</strong> <a href="https://ervis29.github.io/noor-privacy/">https://ervis29.github.io/noor-privacy/</a></li>
+      </ul>
+      <p>
+        <strong>Contact</strong><br />
+        Service: Noor: Quran &amp; Dhikr (<code>com.noorapp.android</code>)<br />
+        Email: <a href="mailto:noorqurandhikr@gmail.com">noorqurandhikr@gmail.com</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>
+        &copy; 2027 Noor: Quran &amp; Dhikr. This page is a standalone static document containing no JavaScript, no cookies, no analytics, and no tracking scripts.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
